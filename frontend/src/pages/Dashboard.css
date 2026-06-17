@@ -1,0 +1,8 @@
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:1.75rem;}
+.stat-card{background:var(--surface);border-radius:14px;padding:1.4rem;display:flex;align-items:center;gap:1rem;border:1px solid var(--border);border-left:4px solid var(--accent,var(--primary));}
+.stat-icon{font-size:2.2rem;line-height:1;}
+.stat-value{font-size:2rem;font-weight:700;color:var(--accent,var(--primary));}
+.stat-label{font-size:.85rem;color:var(--muted);margin-top:.1rem;}
+.charts-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;}
+.chart-card{background:var(--surface);border-radius:14px;padding:1.5rem;border:1px solid var(--border);}
+.chart-card h2{font-size:1rem;font-weight:600;margin-bottom:1rem;}
